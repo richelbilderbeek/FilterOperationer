@@ -5,14 +5,9 @@
 
 int ribi::FilterOperationerMenuDialog::ExecuteSpecific(const std::vector<std::string>& argv) noexcept
 {
-  const int argc = static_cast<int>(argv.size());
-  if (argc == 1)
-  {
-    std::cout << GetHelp() << '\n';
-    return 0;
-  }
-  assert(!"TODO");
-  return 0;
+  //This tool has no command-line options of its own
+  std::cout << GetHelp() << '\n';
+  return argv.size() == 1 ? 0 : 1;
 }
 
 ribi::About ribi::FilterOperationerMenuDialog::GetAbout() const noexcept
